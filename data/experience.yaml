@@ -8,7 +8,7 @@ entries:
     end: "Present"
     description: "Working on Erlang-based systems in robotics and automation."
     tech: ["Erlang"]
-  - role: "Travel to Earth"
+  - role: "Travel around Earth (Bay Area)"
     start: "May '26"
     end: "August '26"
   - role: "Senior Software Engineer"
