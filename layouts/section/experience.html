@@ -11,7 +11,7 @@
       <span class="timeline-line-hover-dot" aria-hidden="true"></span>
     </div>
   <ol class="timeline">
-    {{ range .Site.Data.experience.entries }}
+    {{ range hugo.Data.experience.entries }}
     {{ $e := . }}
     <li class="timeline-item">
       <span class="timeline-marker" aria-hidden="true"></span>

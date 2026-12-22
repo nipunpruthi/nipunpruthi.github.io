@@ -6,7 +6,7 @@
   <div class="papershelf-intro">{{ . }}</div>
   {{ end }}
   <ol class="papershelf-list">
-    {{ range .Site.Data.papershelf.entries }}
+    {{ range hugo.Data.papershelf.entries }}
     <li class="papershelf-item">
       <div class="papershelf-meta">
         {{ if .url }}

@@ -42,18 +42,18 @@ publishDir = "public"
 [params]
   # Deploy version: bump or set via env (e.g. HUGO_PARAMS_VERSION) to verify which build is live (meta tag + CSS query in Network tab).
   version = "1.0.0"
-  # Used in meta description and search; include name + hire/role keywords for recruiters.
-  description = "Nipun Pruthi — Senior Software Engineer. Backend, system design, cloud, AI workflows, Java, APIs. Ex-ixigo, IIT Roorkee. Open to full-time and contract."
+  # Used in meta description and search; include name + positioning keywords.
+  description = "Nipun Pruthi — Technical Product Builder | Consumer Products, Growth & AI Prototyping. 6+ years across travel, fintech and e-commerce."
   # Optional: meta keywords for crawlers (Google largely ignores; other engines may use).
-  keywords = "Nipun Pruthi, software engineer, senior software engineer, hire software engineer, backend engineer, Java, system design, APIs, cloud, AI workflows, IIT Roorkee, ixigo, open to work"
+  keywords = "Nipun Pruthi, technical product builder, consumer products, growth, AI prototyping, product engineering, travel, fintech, e-commerce, IIT Roorkee"
   # Site name shown in Google/search and social (e.g. under URL). Use this to override "GitHub" on *.github.io.
   site_name = "Nipun Pruthi Official"
   # Shown after site title on home page and in Google search.
-  title_suffix = " Official | Senior Software Engineer"
+  title_suffix = " | Technical Product Builder | Consumer Products, Growth & AI Prototyping"
   # Landing page hero (override in content/_index.md front matter if needed)
   greeting_prefix = "Hey, I am "
   hero_name = "Nipun Pruthi"
-  tagline = "software engineering. always building."
+  tagline = "Technical Product Builder | Consumer Products, Growth & AI Prototyping"
   # Set to true to show Papershelf in the main nav (page stays at /papershelf/ either way)
   show_papershelf = true
   # Landing: profile image (path relative to static/, e.g. img/self.jpeg). Also used as site thumbnail (og:image).
@@ -63,7 +63,7 @@ publishDir = "public"
   # Short "what I do" line under the greeting (optional; tagline is used if empty)
   what_i_do = ""
   # Shown in hero when set (e.g. "Open to new opportunities · Open to relocation"). Leave empty to hide.
-  opportunities_note = "Actively looking for new opportunities · Open to relocation"
+  opportunities_note = "Actively looking for building opportunities · Open to relocation"
   # UPDATE badge blink cycle in seconds (e.g. 3 = gentle 3s pulse).
   opportunities_blink_seconds = 1
   # Social links (leave empty to hide). Use full URLs; for email use address only (mailto: is added).

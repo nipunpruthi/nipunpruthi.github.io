@@ -7,7 +7,7 @@
       {{ $name := .Param "hero_name" | default .Site.Params.hero_name | default .Site.Title }}
       <h1 class="hero-greeting">{{ $prefix }}<span class="hero-name">{{ $name }}</span></h1>
       {{ $what := .Param "what_i_do" | default .Site.Params.what_i_do | default .Site.Params.tagline }}
-      <p class="hero-tagline">{{ $what | default "Software engineer" }}</p>
+      <p class="hero-tagline">{{ $what | default "Technical Product Builder" }}</p>
       {{ $blinkSec := .Param "opportunities_blink_seconds" | default .Site.Params.opportunities_blink_seconds | default 3 }}
       {{ with .Param "opportunities_note" | default .Site.Params.opportunities_note }}
       <p class="hero-opportunities" style="--hero-update-blink-duration: {{ $blinkSec }}s;"><span class="hero-opportunities-update" aria-hidden="true">UPDATE</span><span class="hero-opportunities-dot" aria-hidden="true"></span>{{ . }}</p>
@@ -33,7 +33,7 @@
 {{ partial "home-education.html" . }}
 <section class="home-section home-hire-cta" id="hire">
   <h2 class="home-section-title">Hiring?</h2>
-  <p class="home-hire-cta-text">I'm a <strong>Senior Software Engineer</strong> and <strong>backend engineer</strong> open to full-time and contract roles. <a href="{{ "work-with-me/" | relURL }}">Work with me →</a></p>
+  <p class="home-hire-cta-text">I'm a <strong>technical product builder</strong> open to full-time and contract roles. <a href="{{ "work-with-me/" | relURL }}">Work with me →</a></p>
 </section>
 {{ partial "social-links.html" . }}
 {{ end }}
