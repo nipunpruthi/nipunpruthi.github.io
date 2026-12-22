@@ -29,6 +29,7 @@
           </div>
           <div class="timeline-period">{{ $e.start }} — {{ $e.end }}</div>
         </div>
+        {{ with $e.focus }}<p class="timeline-focus">Focus: {{ . }}</p>{{ end }}
         {{ if or $e.description $e.location }}
         <div class="timeline-meta-row">
           {{ with $e.description }}<p class="timeline-description">{{ . }}</p>{{ end }}
